@@ -136,7 +136,7 @@ bash deploy/ubuntu/deploy.sh                 # ブリッジと管理アプリを
 ```bash
 bash deploy/ubuntu/setup_host.sh <ssh の宛先> <機器名の頭>      # 例: setup_host.sh latitude Lat
 ```
-hamada の環境を Mac 経由で配り(約 5.5GB)、Python 環境・systemd(声・翻訳・ブリッジ)・管理アプリ・自動起動までを入れます。
+hamada の環境を Mac 経由で配り(約 5.5GB)、Python 環境・systemd(声・翻訳・ブリッジ)・管理アプリ(アイコンから開く。自動では開きません)までを入れます。
 宛先で一度だけ `sudo loginctl enable-linger $USER` と `sudo usermod -aG dialout $USER`(その後、再起動)を実行しておいてください。
 このあと、StackChan を USB で挿すだけで、何も書き込まれていない新品は自動でファームウェアが書かれ、登録済みの機器はそのまま使えます。
 新しい Arduino のスティックも、挿すと自動でスケッチが書き込まれます(Ubuntu 26.04 には `sg` が無いので、グループの反映には再起動が要ります)。
